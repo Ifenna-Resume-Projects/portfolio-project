@@ -1,0 +1,42 @@
+name: Ifenna Ekwunife
+headline: Computer engineer working across full-stack software and robotics
+bio: >-
+  I'm an Applications Engineer at Avidbots, where I deploy and troubleshoot autonomous cleaning robots,
+  and a Master of Engineering student at the University of Guelph. I build full-stack applications with
+  Java, Spring Boot and React, and robotics and embedded systems in C++.
+links:
+  - { label: GitHub, url: "https://github.com/ekwunifeifenna" }
+  - { label: LinkedIn, url: "https://www.linkedin.com/in/ifenna-ekwunife" }
+skills:
+  - name: Languages
+    items: [Java, TypeScript, JavaScript, Python, C++20, C, SQL, VHDL, MATLAB]
+  - name: Web & Backend
+    items: [Spring Boot, PostgreSQL, Flyway, REST APIs, React, Next.js, Node.js, AWS]
+  - name: Tools & Testing
+    items: [Git, Linux, Docker, GitHub Actions, Testcontainers, Playwright, GoogleTest, CMake]
+  - name: Robotics & Embedded
+    items: [ROS 2, Nav2, SLAM, Sensor fusion, Gazebo, ESP-IDF, MQTT, Quartus, Eagle]
+experience:
+  - organization: Avidbots Corporation
+    role: Applications Engineer
+    location: Kitchener, ON
+    period: Nov 2024 – Present
+    highlights:
+      - Deployed and configured autonomous cleaning robots on-site, ensuring 99% uptime through map tuning and network integration.
+      - Resolved 95% of field commissioning and troubleshooting incidents without escalation.
+      - Designed test plans to validate new robot features on-site; wrote Python scripts to analyze performance data.
+  - organization: Royal Bank of Canada
+    role: Operations Officer Summer Intern
+    location: Toronto, ON
+    period: Summers 2022, 2023, 2024
+    highlights:
+      - Coordinated loan approvals and monitored transaction data for anomalies and compliance.
+education:
+  - school: University of Guelph
+    program: "Master of Engineering: Computer Engineering"
+    location: Guelph, ON
+    period: Sep 2026 – Present
+  - school: University of Western Ontario
+    program: "Computer Engineering: Electronic Devices for Ubiquitous Computing"
+    location: London, ON
+    period: Sep 2020 – Apr 2024
