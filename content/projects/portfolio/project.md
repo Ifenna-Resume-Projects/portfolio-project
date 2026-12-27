@@ -2,8 +2,10 @@
 title: Portfolio
 summary: This site. A React front end and a Spring Boot API that reads its content from Markdown files.
 tags: [Java, Spring Boot, React, TypeScript, Docker]
-status: building
+status: shipped
 order: 40
+links:
+  - { label: Live site, url: "https://portfolio-project.ifennaekwunife73.workers.dev" }
 ---
 ## What it does
 

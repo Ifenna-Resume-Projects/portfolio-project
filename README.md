@@ -2,6 +2,8 @@
 
 My portfolio site: projects, experience and build notes. A React front end reads from a Spring Boot API, which loads its content from Markdown files in this repo. There is no database.
 
+**Live:** <https://portfolio-project.ifennaekwunife73.workers.dev>
+
 | Part | Technology |
 |---|---|
 | `web/` | React, TypeScript, Vite |
