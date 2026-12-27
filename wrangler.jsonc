@@ -1,0 +1,11 @@
+// Serves web/dist as static files on Cloudflare Workers. There is no Worker code.
+// "name" must match the Worker's name in the Cloudflare dashboard, or the build fails.
+{
+  "name": "portfolio-project",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./web/dist",
+    // Pages such as /projects/x exist only in React Router, so unknown paths get index.html.
+    "not_found_handling": "single-page-application"
+  }
+}
