@@ -1,0 +1,20 @@
+name: Build static site
+description: Builds web/dist, including the saved API responses. Shared by CI and deployment.
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-java@v6
+      with:
+        distribution: temurin
+        java-version: 21
+        cache: gradle
+    - uses: actions/setup-node@v7
+      with:
+        node-version-file: .nvmrc
+        cache: npm
+        cache-dependency-path: web/package-lock.json
+    - run: npm ci
+      shell: bash
+      working-directory: web
+    - run: scripts/build-static.sh
+      shell: bash
