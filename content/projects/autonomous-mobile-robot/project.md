@@ -4,6 +4,8 @@ summary: A simulated robot that maps a room, localizes itself and patrols autono
 tags: [C++, ROS 2, Nav2, Gazebo]
 status: shipped
 order: 30
+links:
+  - { label: Code, url: "https://github.com/Ifenna-Resume-Projects/Autonomous-Robot" }
 ---
 ## What it does
 

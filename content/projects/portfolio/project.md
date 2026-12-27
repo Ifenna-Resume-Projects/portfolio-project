@@ -6,6 +6,7 @@ status: shipped
 order: 40
 links:
   - { label: Live site, url: "https://portfolio-project.ifennaekwunife73.workers.dev" }
+  - { label: Code, url: "https://github.com/Ifenna-Resume-Projects/portfolio-project" }
 ---
 ## What it does
 
