@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Builds the whole site as static files in web/dist.
 # It runs the API once and saves each response, so the published site needs no server.
-# Needs: JDK 21, Node (see .nvmrc) with web/ packages installed, curl and jq.
+# Needs: JDK 21, Node (see .nvmrc) with web/ packages installed, and curl.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -42,7 +42,8 @@ save navigation
 save profile
 save projects
 save journal
-jq -r '.[].slug' "$out/projects.json" | while read -r slug; do
+node -e 'JSON.parse(require("fs").readFileSync(process.argv[1])).forEach((p) => console.log(p.slug))' \
+  "$out/projects.json" | while read -r slug; do
   save "projects/$slug"
   save "projects/$slug/journal"
 done

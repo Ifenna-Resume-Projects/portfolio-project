@@ -7,7 +7,7 @@ My portfolio site: projects, experience and build notes. A React front end reads
 | `web/` | React, TypeScript, Vite |
 | `api/` | Java 21, Spring Boot |
 | `content/` | Markdown and YAML: everything shown on the site |
-| Hosting | Cloudflare Pages, deployed by GitHub Actions |
+| Hosting | Cloudflare Workers static assets, rebuilt on every merge to `main` |
 
 ## How it works
 
@@ -16,7 +16,7 @@ flowchart LR
   content["content/<br/>Markdown"] --> api["Spring Boot API"]
   api -->|"build: save responses as JSON"| site["Static site"]
   web["React app"] --> site
-  site --> pages["Cloudflare Pages"]
+  site --> worker["Cloudflare Worker"]
 ```
 
 1. At startup the API reads every file in `content/`. If a required field is missing or a value is invalid, it stops and names the file.
@@ -44,7 +44,7 @@ cd api && ./gradlew test
 cd web && npm run lint && npm test
 ```
 
-To build exactly what gets published, run `scripts/build-static.sh` (also needs `curl` and `jq`). To run everything as one live app:
+To build exactly what gets published, run `scripts/build-static.sh` (also needs `curl`). To run everything as one live app:
 
 ```bash
 docker build -t portfolio . && docker run --rm -p 8080:8080 portfolio
