@@ -8,7 +8,7 @@ The site is a **Cloudflare Worker** connected to this repo, on the free plan. Th
 |---|---|
 | Git account | `Ifenna-Resume-Projects` |
 | Repository | `portfolio-project` |
-| Worker / project name | `portfolio` (must match `name` in `wrangler.jsonc`) |
+| Worker / project name | `portfolio-project` (must match `name` in `wrangler.jsonc`) |
 | Production branch | `main` |
 | Root directory | `/` (leave the default) |
 | Build command | `scripts/cloudflare-build.sh` |
@@ -24,8 +24,8 @@ The site needs no database, API address or GitHub secrets. Cloudflare reads the 
 1. Open **Workers & Pages** in the [Cloudflare dashboard](https://dash.cloudflare.com/?to=/:account/workers-and-pages).
 2. Select **Create application**, then **GitHub**.
 3. Choose `portfolio-project`. If it is not listed, see below.
-4. Enter the values from the table and select **Save and Deploy**.
-5. When the build finishes, open the address shown on the Worker's page: `https://portfolio.<account>.workers.dev`.
+4. Enter the values from the table and select **Save and Deploy**. If the Worker already exists, they are under its **Settings** → **Builds**.
+5. When the build finishes, open the address shown on the Worker's page: `https://portfolio-project.<account>.workers.dev`.
 
 **Repository not listed?** Cloudflare's GitHub app may be limited to certain repos. On GitHub, open the `Ifenna-Resume-Projects` organization → **Settings** → **GitHub Apps** → **Cloudflare Workers and Pages** → **Configure**, add `portfolio-project`, save and reload the Cloudflare page.
 
@@ -39,6 +39,7 @@ The site needs no database, API address or GitHub secrets. Cloudflare reads the 
 
 | Log says | Fix |
 |---|---|
+| `web/dist` does not exist | The build command is missing. Set it to `scripts/cloudflare-build.sh` |
 | The Worker name does not match | Make the dashboard name and `name` in `wrangler.jsonc` the same |
 | `scripts/cloudflare-build.sh` not found | Set the root directory back to `/` |
 | The API did not start | A content file is invalid. The log names the file and field |

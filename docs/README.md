@@ -76,7 +76,7 @@ When you finish a project: set `status: shipped`, add its links, give it a low `
 
 **Put the link in the header, beside LinkedIn and GitHub.** This is the most useful place, because the site leads to all of your work:
 
-> linkedin.com/in/ifenna-ekwunife · github.com/ekwunifeifenna · **portfolio.ifennaekwunife73.workers.dev**
+> linkedin.com/in/ifenna-ekwunife · github.com/ekwunifeifenna · **portfolio-project.ifennaekwunife73.workers.dev**
 
 **Do not give it a Projects entry by default.** Workout Tracker already shows the same stack with a database, security and sync, so it is the stronger use of the space. If you need another full-stack project for a particular job, add this below the existing ones:
 
