@@ -5,6 +5,7 @@ bio: >-
   and a Master of Engineering student at the University of Guelph. I build full-stack applications with
   Java, Spring Boot and React, and robotics and embedded systems in C++.
 links:
+  - { label: Email, url: "mailto:ifennaekwunife73@gmail.com" }
   - { label: GitHub, url: "https://github.com/ekwunifeifenna" }
   - { label: LinkedIn, url: "https://www.linkedin.com/in/ifenna-ekwunife" }
 skills:

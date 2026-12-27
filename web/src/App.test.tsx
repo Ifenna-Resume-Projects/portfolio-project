@@ -22,7 +22,8 @@ beforeEach(() => {
   fetchMock.mockReset().mockImplementation(async (path) =>
     path in responses ? Response.json(responses[path]) : new Response('{}', { status: 404 }))
   vi.stubGlobal('fetch', fetchMock)
-  vi.stubGlobal('scrollTo', vi.fn())
+  // Current browsers return a Promise here, which must not reach React as an effect's cleanup.
+  vi.stubGlobal('scrollTo', vi.fn(async () => {}))
 })
 afterEach(() => {
   cleanup()
@@ -41,6 +42,15 @@ test('nav bar shows an error when the API is down', async () => {
   fetchMock.mockImplementation(async () => new Response('', { status: 502 }))
   open('/nowhere')
   expect((await screen.findByRole('alert')).textContent).toContain('Could not load menu')
+})
+
+test('nav links change the page without a refresh', async () => {
+  open('/projects/one')
+  await screen.findByRole('heading', { name: 'Project One' })
+  fireEvent.click(await screen.findByRole('link', { name: 'Projects' }))
+  expect(await screen.findByRole('heading', { name: 'Projects' })).toBeTruthy()
+  fireEvent.click(screen.getByRole('link', { name: 'Home' }))
+  expect((await screen.findByRole('link', { name: 'Home' })).getAttribute('aria-current')).toBe('page')
 })
 
 test('projects can be filtered by tag', async () => {

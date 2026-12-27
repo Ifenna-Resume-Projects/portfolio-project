@@ -9,7 +9,10 @@ import { ProjectsPage } from './pages/ProjectsPage'
 
 export default function App() {
   const { pathname } = useLocation()
-  useEffect(() => window.scrollTo(0, 0), [pathname])
+  useEffect(() => {
+    // Keep the braces: scrollTo returns a Promise in current browsers, and React would treat it as a cleanup.
+    window.scrollTo(0, 0)
+  }, [pathname])
 
   return (
     <>
