@@ -76,4 +76,4 @@ More on each side: [api/README.md](api/README.md) and [web/README.md](web/README
 
 ## Update it
 
-Adding a project means adding one Markdown file and merging a pull request. The [owner's guide](docs/README.md) covers that, resume placement and [hosting setup](docs/deploy.md).
+Adding a project means adding one Markdown file and merging a pull request. See [updating the site](docs/README.md) and [hosting](docs/deploy.md).
